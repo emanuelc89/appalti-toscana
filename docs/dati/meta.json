@@ -1,57 +1,56 @@
 {
- "generato": "2026-12-10T06:00:48+00:00",
+ "generato": "2026-12-11T01:47:22+00:00",
  "fonte": "ANAC - Piattaforma di Pubblicita' a Valore Legale (pubblicitalegale.anticorruzione.it)",
  "licenza_dati": "CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0/",
  "attribuzione": "Appalti Toscana (github.com/emanuelc89/appalti-toscana), elaborazione su dati ANAC",
  "ultima_finestra": {
-  "dal": "2026-12-07",
-  "al": "2026-12-10"
+  "dal": "2026-12-08",
+  "al": "2026-12-11"
  },
  "conteggi": {
   "4": {
-   "raccolti": 206,
-   "uniche": 206,
+   "raccolti": 194,
+   "uniche": 194,
    "toscana": {
     "B": 2,
-    "A": 9
+    "A": 12
    }
   },
   "5b": {
-   "raccolti": 43,
-   "uniche": 42,
+   "raccolti": 51,
+   "uniche": 51,
    "toscana": {
-    "A": 4,
+    "A": 9,
     "B": 1
    }
   },
   "5a": {
-   "raccolti": 4,
-   "uniche": 4,
+   "raccolti": 7,
+   "uniche": 7,
    "toscana": {}
   },
   "2": {
-   "raccolti": 0,
-   "uniche": 0,
+   "raccolti": 2,
+   "uniche": 2,
    "toscana": {}
   },
   "7": {
-   "raccolti": 473,
-   "uniche": 432,
+   "raccolti": 616,
+   "uniche": 586,
    "toscana": {
-    "A": 20,
-    "B": 6,
-    "M": 1
+    "A": 35,
+    "B": 6
    }
   },
   "8a": {
-   "raccolti": 6091,
-   "uniche": 6088,
+   "raccolti": 9074,
+   "uniche": 9069,
    "toscana": {
-    "B": 355
+    "B": 547
    }
   }
  },
- "archivio_nuovi_record": 0,
+ "archivio_nuovi_record": 433,
  "archivio_nuove_versioni": 0,
- "recenti": 361
+ "recenti": 372
 }
