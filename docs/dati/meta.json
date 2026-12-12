@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-12T01:46:11+00:00",
+ "generato": "2026-12-12T07:58:32+00:00",
  "fonte": "ANAC - Piattaforma di Pubblicita' a Valore Legale (pubblicitalegale.anticorruzione.it)",
  "licenza_dati": "CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0/",
  "attribuzione": "Appalti Toscana (github.com/emanuelc89/appalti-toscana), elaborazione su dati ANAC",
@@ -46,10 +46,10 @@
    }
   },
   "8a": {
-   "raccolti": 15195,
-   "uniche": 15177,
+   "raccolti": 15191,
+   "uniche": 15173,
    "toscana": {
-    "B": 909
+    "B": 908
    }
   }
  },
